@@ -1,3 +1,14 @@
+/*
+ * Firmware para Arduino Nano (ATmega328P - Old Bootloader)
+ * -------------------------------------------------------------------------
+ * Comunicación: Configurado para operar mediante conexión USB. El módulo
+ *               Bluetooth integrado en la placa permanece deshabilitado.
+ *
+ * ADVERTENCIA DE CONEXIÓN:
+ * Para garantizar un funcionamiento correcto y sin fallos, NO conectar el
+ * cable de alimentación de la línea 5V_LOGICO al pin 5V del Arduino Nano.
+ */
+
 // =====================================================================
 //  Clasificadora de M&M por colores — comunicación por USB Serial
 //  Diseño Mecatrónico I · Unipamplona
